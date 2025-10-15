@@ -1,0 +1,32 @@
+body{
+    display:grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 100px 100px 200px 100px;
+    gap: 10px;   
+    "h h h h"
+    "n n n n"
+    
+
+}
+
+header{
+    grid-area: h;
+color: rgb(72, 133, 23);
+}
+
+nav{
+    grid-area: n;
+    background-color: rgb(72, 133, 23);;
+}
+
+article{
+     grid-area: ar;
+}
+
+aside{
+     grid-area: as;
+}
+
+footer{
+     grid-area: f;
+}
