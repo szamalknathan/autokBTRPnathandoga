@@ -1,32 +1,51 @@
-body{
-    display:grid;
-    grid-template-columns: 1fr 2fr 1fr;
-    grid-template-rows: 100px 100px 200px 100px;
-    gap: 10px;   
+body {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: 100px 100px 100px 100px;
+  gap: 10px;
+  grid-template-areas:
     "h h h h"
     "n n n n"
-    
-
+    "ar ar as"
+    "f f f f";
 }
 
-header{
-    grid-area: h;
-color: rgb(72, 133, 23);
+header {
+  grid-area: h;
+  color: rgb(72, 133, 23);
 }
 
-nav{
-    grid-area: n;
-    background-color: rgb(72, 133, 23);;
+nav {
+  grid-area: n;
+  background-color: rgb(72, 133, 23);
+  color: aquamarine;
+  border: 1px solid rgb(72, 133, 23);
 }
 
-article{
-     grid-area: ar;
+article {
+  grid-area: ar;
+  border: 1px grey;
+  color: black;
+  
+  h2 {
+    color: aquamarine;
+  }
 }
 
-aside{
-     grid-area: as;
+aside {
+  grid-area: as;
+  
+  border: 1px grey;
 }
 
-footer{
-     grid-area: f;
+footer {
+  grid-area: f;
+  
+  color: aquamarine;
+  border: 1px grey;
+}
+
+img {
+  width: 100%;
+  border: 10px grey;
 }
